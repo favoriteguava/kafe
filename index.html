@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="cards">
+        <div class="menu-card">
+            <img src="ванильныйраф.jpeg" alt="Раф">
+            <div class="card-body">
+                <span class="tag">Новинка</span>
+                <h3>Ванильный Раф</h3>
+                <p>Сливочный кофейный напиток с натуральной ванилью (350 мл).</p>
+                <div class="card-bottom">
+                    <span class="price">1 500 тг</span>
+                    <button class="btn-small" onclick="alert('Ванильный Раф добавлен в заказ!')">Заказать</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <img src="миндальныйкруассан.jpeg" alt="Круассан">
+            <div class="card-body">
+                <span class="tag">Свежее</span>
+                <h3>Миндальный круассан</h3>
+                <p>Хрустящее слоеное тесто с нежным миндальным кремом внутри.</p>
+                <div class="card-bottom">
+                    <span class="price">1 350 тг</span>
+                    <button class="btn-small" onclick="alert('Круассан добавлен в заказ!')">Заказать</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div id="booking" class="section bg-dark">
+        <div class="container">
+            <h2 class="section-title white-text">Забронировать столик</h2>
+            <p class="subtitle-text">Оставьте заявку, и мы подготовим для вас место к нужному времени</p>
+
+            <form class="form-box" onsubmit="alert('Спасибо! Столик успешно забронирован.'); return false;">
+                <input type="text" placeholder="Ваше имя" required>
+                <input type="tel" placeholder="Номер телефона" required>
+                <select>
+                    <option>Столик на 2 человека</option>
+                    <option>Столик на 4 человека</option>
+                    <option>Место у окна (1 человек)</option>
+                </select>
+                <button type="submit" class="btn btn-orange">Подтвердить бронь</button>
+            </form>
+        </div>
+    </div>
+
+
+    <div id="contacts" class="footer">
+        <div class="container">
+            <div class="footer-cols">
+                <div>
+                    <h3>Кофе & Круассан</h3>
+                    <p>Лучший кофе в городе каждый день.</p>
+                </div>
+                <div>
+                    <h4>Контакты</h4>
+                    <p>Адрес: ул. Абилкайыр хана, 45</p>
+                    <p>Телефон: +7 (777) 123-45-67</p>
+                </div>
+                <div>
+                    <h4>Режим работы</h4>
+                    <p>Пн - Пт: 08:00 – 22:00</p>
+                    <p>Сб - Вс: 09:00 – 23:00</p>
+                </div>
+            </div>
+            <div class="copyright">
+                © 2026 Кофейня «Кофе & Круассан». Учебный проект.
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
+</body>
+
+</html>
